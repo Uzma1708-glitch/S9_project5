@@ -1,0 +1,9 @@
+*{
+    background-color: rgb(155, 144, 73);
+    color: black;
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+}
