@@ -1,9 +1,14 @@
 *{
-    background-color: rgb(155, 144, 73);
-    color: black;
+    background-color: rgb(145, 151, 69);
+    color: black;   
 }
 
 .head{
     display: flex;
     gap: 20px;
+    background-color: rgb(0, 0, 0);
+    color: black;
+}
+.glass-btn{
+    color: azure;
 }

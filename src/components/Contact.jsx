@@ -1,5 +1,5 @@
 import { Link , useLocation } from "react-router-dom";
-import{useState} from "react"
+import{useState,useEffect} from "react"
 import "../components/contact.css";
 import profile from "/pfp.jpg"
 
@@ -7,6 +7,10 @@ import profile from "/pfp.jpg"
 function Contact() {
      const location = useLocation();
      const [message, setMessage] = useState("");
+
+     useEffect(()=> {
+        alert(localStorage.getItem("msg"));
+     }, []);
     return (
         <>
             <div className="head">
@@ -32,10 +36,10 @@ function Contact() {
 
                     <div className="info-section">
                          <p>{location.state?.course}</p>
-                        <p><span>ID Number:</span> 2500030162</p>
-                        <p><span>Name:</span> Dheeraj Mani Kumar</p>
-                        <p><span>Phone:</span> 9347457540</p>
-                        <p><span>Email:</span> dheeraj@gmail.com</p>
+                        <p><span>ID Number:</span> 2500030304</p>
+                        <p><span>Name:</span> mohammed uzma samreen</p>
+                        <p><span>Phone:</span>2536657692</p>
+                        <p><span>Email:</span> samreen@gmail.com</p>
                         <p><span>Address:</span> Vijayawada , Andhra Pradesh</p>
                         <p><span>Department:</span> CSE</p>
                         <p><span>College:</span>KL UNIVERSITY</p>

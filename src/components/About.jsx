@@ -1,10 +1,15 @@
 import { Link, useLocation } from "react-router-dom";
+import{useState,useEffect} from "react"
 import "../components/styles.css";
 
 function About() {
   const location = useLocation();
   const course =
     location.state?.course || localStorage.getItem("course");
+
+    useEffect(()=> {
+        alert(localStorage.getItem("msg"));
+     }, []);
 
   return (
     <>

@@ -1,10 +1,14 @@
 import { Link , useLocation } from "react-router-dom"
-import{useState} from "react"
+import{useState,useEffect} from "react"
 import "../components/styles.css"
 
 function Home() {
      const location = useLocation();
      const [message, setMessage] = useState("");
+
+     useEffect(()=> {
+        alert(localStorage.getItem("msg"));
+     }, []);
     return (
         <>
             <div className="head">
